@@ -10,10 +10,10 @@ using System.Windows.Forms;
 
 namespace WordGuessApplicationTP
 {
-    public partial class Form1 : Form
+    public partial class frmGuessWord : Form
     {
         string wordToGuess = "computer";
-        public Form1()
+        public frmGuessWord()
         {
             InitializeComponent();
             lblWord.Text = "c??????r";

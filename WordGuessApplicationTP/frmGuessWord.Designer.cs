@@ -1,6 +1,6 @@
 ﻿namespace WordGuessApplicationTP
 {
-    partial class Form1
+    partial class frmGuessWord
     {
         /// <summary>
         /// Required designer variable.
